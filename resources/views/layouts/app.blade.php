@@ -3,12 +3,6 @@
 <html lang="id">
     @include('layouts.head')
     <body>
-        <!-- Preloader (opsional) -->
-        <div id="preloader"></div>
-
-        <!-- Navbar -->
-        @include('partials.navbar')
-
         <!-- Main Content -->
         @yield('content')
 

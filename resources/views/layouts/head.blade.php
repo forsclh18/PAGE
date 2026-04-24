@@ -1,46 +1,34 @@
-
 <head>
-    <meta charset="utf-8">
-    <title>@yield('title', 'RZF Software - Professional Application Developer')</title>
-    <meta name="description" content="@yield('description', 'RZF Software - Solusi Aplikasi Kasir & Keuangan, Custom Aplikasi Profesional di Kuningan, Jawa Barat')">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="csrf-token" content="{{ csrf_token() }}">
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>juju janggal</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" sizes="16x16" href="{{ asset('rzf/assets/images/rzfpng') }}">
-    <link rel="icon" type="image/png" sizes="32x32" href="{{ asset('rzf/assets/images/rzf.png') }}">
-    <link rel="apple-touch-icon" href="{{ asset('rzf/assets/images/rzf.png') }}">
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i" rel="stylesheet">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome 6 (Free) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Vendor CSS Files -->
+  <link href="{{ asset('assets/vendor/bootstrap/css/bootstrap.min.css') }}" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
-    <!-- Slick Slider CSS -->
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/slick/slick.css') }}">
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/slick/slick-theme.css') }}">
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
 
-    <!-- Template CSS -->
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/animate.css') }}">
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/iconfont.css') }}">
-    {{-- <link rel="stylesheet" href="{{ asset('rzf/assets/css/font-awesome.min.css') }}"> --}} {{-- Digantikan dengan Font Awesome 6 --}}
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/bootstrap.css') }}">
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/magnific-popup.css') }}">
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/bootsnav.css') }}">
-
-    <!-- For Plugins external css -->
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/plugins.css') }}">
-
-    <!-- Theme custom css -->
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/style.css') }}">
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/colors/maron.css') }}">
-
-    <!-- Theme Responsive css -->
-    <link rel="stylesheet" href="{{ asset('rzf/assets/css/responsive.css') }}">
-
-    <!-- Modernizr JS -->
-    <script src="{{ asset('rzf/assets/js/vendor/modernizr-2.8.3-respond-1.4.2.min.js') }}"></script>
+  <!-- =======================================================
+  * Template Name: Gp
+  * Template URL: https://bootstrapmade.com/gp-free-multipurpose-html-bootstrap-template/
+  * Updated: Aug 15 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
 </head>
